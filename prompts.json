@@ -1,0 +1,634 @@
+[
+  {
+    "id": 1,
+    "text": "What’s your greatest addiction?"
+  },
+  {
+    "id": 2,
+    "text": "Have you ever confessed feelings for someone that weren’t reciprocated? If so, what was that experience like?"
+  },
+  {
+    "id": 3,
+    "text": "How did your parents influence your relationship with food?"
+  },
+  {
+    "id": 4,
+    "text": "Describe the hardest conversation you’ve had."
+  },
+  {
+    "id": 5,
+    "text": "Who in your life would you like to get to know on a deeper level?"
+  },
+  {
+    "id": 6,
+    "text": "What’s something you’re afraid people will never fully understand about you?"
+  },
+  {
+    "id": 7,
+    "text": "What frustrates you the most about being your gender?"
+  },
+  {
+    "id": 8,
+    "text": "Describe your parents’ marital status. How does their relationship affect your view of love?"
+  },
+  {
+    "id": 9,
+    "text": "When was the last time you felt like you were enough?"
+  },
+  {
+    "id": 10,
+    "text": "What false belief has your family held?"
+  },
+  {
+    "id": 11,
+    "text": "How have your parents shaped how you communicate with others?"
+  },
+  {
+    "id": 12,
+    "text": "What’s a truth you've been avoiding?"
+  },
+  {
+    "id": 13,
+    "text": "Do you think you need to work on being more vulnerable?"
+  },
+  {
+    "id": 14,
+    "text": "How do you want others to remember you, and what steps are you taking to live that way?"
+  },
+  {
+    "id": 15,
+    "text": "If your life were a canvas, what would the painting depict?"
+  },
+  {
+    "id": 16,
+    "text": "What’s the hardest drug you’ve done? Do you have a desire to do more?"
+  },
+  {
+    "id": 17,
+    "text": "Describe the last time you felt lost."
+  },
+  {
+    "id": 18,
+    "text": "How does your sexual orientation affect your life?"
+  },
+  {
+    "id": 19,
+    "text": "What is your first recollection of being attracted to someone?"
+  },
+  {
+    "id": 20,
+    "text": "What is the hardest question about faith that you’ve struggled to answer?"
+  },
+  {
+    "id": 21,
+    "text": "How has the financial situation you were born into influenced your career choices and pursuits?"
+  },
+  {
+    "id": 22,
+    "text": "Is there a difference between living and existing?"
+  },
+  {
+    "id": 23,
+    "text": "How likable do you think you are?"
+  },
+  {
+    "id": 24,
+    "text": "Is there a past connection you’d like to rekindle?"
+  },
+  {
+    "id": 25,
+    "text": "At what time in your life were you the best-looking?"
+  },
+  {
+    "id": 26,
+    "text": "Is love something that is discovered or created?"
+  },
+  {
+    "id": 27,
+    "text": "How often do you think about sex?"
+  },
+  {
+    "id": 28,
+    "text": "How has your relationship with faith evolved?"
+  },
+  {
+    "id": 29,
+    "text": "Describe your relationship with porn."
+  },
+  {
+    "id": 30,
+    "text": "Do you have a hidden passion or interest you wish more people knew about? What’s kept it under wraps?"
+  },
+  {
+    "id": 31,
+    "text": "Have you ever been in love with someone to the extent that it led you to sabotage your own well-being?"
+  },
+  {
+    "id": 32,
+    "text": "What would we be celebrating if we met a year from now?"
+  },
+  {
+    "id": 33,
+    "text": "What does your personal style say about you?"
+  },
+  {
+    "id": 34,
+    "text": "What’s the most epic party you’ve ever attended?"
+  },
+  {
+    "id": 35,
+    "text": "What would you say if you could send a message to future generations about today's world?"
+  },
+  {
+    "id": 36,
+    "text": "Describe your process of loving yourself. Where are you on this journey?"
+  },
+  {
+    "id": 37,
+    "text": "What’s the most hurtful thing anyone has said to you?"
+  },
+  {
+    "id": 38,
+    "text": "Describe your proudest moment that wasn’t athletic or academic."
+  },
+  {
+    "id": 39,
+    "text": "Describe the most impactful piece of media you’ve consumed."
+  },
+  {
+    "id": 40,
+    "text": "What lies beneath the mask you show the world?"
+  },
+  {
+    "id": 41,
+    "text": "Do you believe in signs or messages from the universe? Have you ever experienced one?"
+  },
+  {
+    "id": 42,
+    "text": "How attractive do you think you are?"
+  },
+  {
+    "id": 43,
+    "text": "Describe your most intense time of feeling in love."
+  },
+  {
+    "id": 44,
+    "text": "What is a past regret that still lingers with you, and what have you learned from it?"
+  },
+  {
+    "id": 45,
+    "text": "If you had the chance to converse with your future self, what questions would you ask?"
+  },
+  {
+    "id": 46,
+    "text": "What are your greatest aspirations? Do you believe you can achieve them?"
+  },
+  {
+    "id": 47,
+    "text": "Have you ever lost consciousness?"
+  },
+  {
+    "id": 48,
+    "text": "How often do you lie? In what situations do you find yourself resorting to lies?"
+  },
+  {
+    "id": 49,
+    "text": "What qualities about me stand out to you, both physically and internally?"
+  },
+  {
+    "id": 50,
+    "text": "Describe someone in your life you are jealous of. What about them causes you to be jealous?"
+  },
+  {
+    "id": 51,
+    "text": "How do you like to make your friends, partner, and family feel special and loved?"
+  },
+  {
+    "id": 52,
+    "text": "In what way has your mother influenced you the most?"
+  },
+  {
+    "id": 53,
+    "text": "How have your relationships shaped your understanding of love and trust?"
+  },
+  {
+    "id": 54,
+    "text": "What’s one risk you wish you had taken? Why did you decide not to?"
+  },
+  {
+    "id": 55,
+    "text": "Describe a lesson you've learned from a significant failure or loss."
+  },
+  {
+    "id": 56,
+    "text": "What truths lie hidden in your dreams?"
+  },
+  {
+    "id": 57,
+    "text": "Is there anything you’d like to tell me but haven’t found the right moment or courage to share yet?"
+  },
+  {
+    "id": 58,
+    "text": "How intentional is the life you live?"
+  },
+  {
+    "id": 59,
+    "text": "What is the first family-related memory that comes to your mind?"
+  },
+  {
+    "id": 60,
+    "text": "If not now, then when?"
+  },
+  {
+    "id": 61,
+    "text": "How confident are you in yourself as a sexual being?"
+  },
+  {
+    "id": 62,
+    "text": "What’s the most meaningful way someone can show appreciation or love to you?"
+  },
+  {
+    "id": 63,
+    "text": "Are you becoming better or worse?"
+  },
+  {
+    "id": 64,
+    "text": "Describe the greatest physical injury you’ve endured."
+  },
+  {
+    "id": 65,
+    "text": "Do you feel you truly know your grandparents as individuals, beyond their role in the family?"
+  },
+  {
+    "id": 66,
+    "text": "What was the craziest night of your life?"
+  },
+  {
+    "id": 67,
+    "text": "How does the media you consume affect who you are attracted to?"
+  },
+  {
+    "id": 68,
+    "text": "How has your background shaped your political views?"
+  },
+  {
+    "id": 69,
+    "text": "Describe a close relationship you’ve had with an animal. What did you learn from them?"
+  },
+  {
+    "id": 70,
+    "text": "When and how did you first learn about how babies are made?"
+  },
+  {
+    "id": 71,
+    "text": "What’s the craziest thing you’ve ever done for love or lust?"
+  },
+  {
+    "id": 72,
+    "text": "What do you think is the purpose of life, and how does that belief affect your everyday actions?"
+  },
+  {
+    "id": 73,
+    "text": "What is a question you’ve always sought an answer to but never found?"
+  },
+  {
+    "id": 74,
+    "text": "What is something you consider true, but no one else seems to agree with you on? (Give us a juicy hot take.)"
+  },
+  {
+    "id": 75,
+    "text": "Why are you worth knowing?"
+  },
+  {
+    "id": 76,
+    "text": "How has your relationship with your body changed over the years?"
+  },
+  {
+    "id": 77,
+    "text": "Describe a bias you possess."
+  },
+  {
+    "id": 78,
+    "text": "What do you see when you look into the depths of my eyes?"
+  },
+  {
+    "id": 79,
+    "text": "Who is your biggest role model?"
+  },
+  {
+    "id": 80,
+    "text": "If you could hold onto one moment forever, which would it be?"
+  },
+  {
+    "id": 81,
+    "text": "How do you nurture and reconnect with your inner child?"
+  },
+  {
+    "id": 82,
+    "text": "Why is there a mismatch between your life expectations and your current reality?"
+  },
+  {
+    "id": 83,
+    "text": "How does the current political climate impact your mental and emotional well-being?"
+  },
+  {
+    "id": 84,
+    "text": "When did you first start thinking about what happens when you die? What do you believe now?"
+  },
+  {
+    "id": 85,
+    "text": "What’s your relationship with death like?"
+  },
+  {
+    "id": 86,
+    "text": "How confident are you in your sexuality?"
+  },
+  {
+    "id": 87,
+    "text": "How has the relationship between your grandparents and your parents influenced your own relationship with them?"
+  },
+  {
+    "id": 88,
+    "text": "Describe your first memory."
+  },
+  {
+    "id": 89,
+    "text": "How often do you sit in your own thoughts?"
+  },
+  {
+    "id": 90,
+    "text": "How do cultural or generational differences manifest in your family relationships?"
+  },
+  {
+    "id": 91,
+    "text": "What is a fear or insecurity you rarely share with others, and how does it affect your life?"
+  },
+  {
+    "id": 92,
+    "text": "What does love mean to you, and how do you recognize it?"
+  },
+  {
+    "id": 93,
+    "text": "Does the confidence you project match how you feel on the inside?"
+  },
+  {
+    "id": 94,
+    "text": "What unhealthy habit are you holding onto?"
+  },
+  {
+    "id": 95,
+    "text": "How has your understanding of friendship evolved as you’ve gotten older?"
+  },
+  {
+    "id": 96,
+    "text": "Do you have a desire to do more in your sexual life?"
+  },
+  {
+    "id": 97,
+    "text": "Do you feel you are in a social hierarchy? Where do you place yourself?"
+  },
+  {
+    "id": 98,
+    "text": "What societal norm do you think needs to be challenged, and why?"
+  },
+  {
+    "id": 99,
+    "text": "When was your first orgasm?"
+  },
+  {
+    "id": 100,
+    "text": "How did your siblings influence your upbringing?"
+  },
+  {
+    "id": 101,
+    "text": "What’s the worst hangover experience you’ve ever had?"
+  },
+  {
+    "id": 102,
+    "text": "What would you change about your relationships with your parental figures?"
+  },
+  {
+    "id": 103,
+    "text": "Did you feel unconditional love from birth?"
+  },
+  {
+    "id": 104,
+    "text": "When do you think you’ll die?"
+  },
+  {
+    "id": 105,
+    "text": "What does living authentically mean to you, and how do you strive to achieve it?"
+  },
+  {
+    "id": 106,
+    "text": "If you find yourself feeling emotionally drained by someone in your life, who is it, and what behaviors contribute to that feeling?"
+  },
+  {
+    "id": 107,
+    "text": "Do you feel worthy of being loved?"
+  },
+  {
+    "id": 108,
+    "text": "Describe your dream living environment."
+  },
+  {
+    "id": 109,
+    "text": "If you could relive one day of your life, what day would it be?"
+  },
+  {
+    "id": 110,
+    "text": "If you could create any art with no limitations, what would you create?"
+  },
+  {
+    "id": 111,
+    "text": "When was a time in your life when your perspective drastically shifted, and what caused that change?"
+  },
+  {
+    "id": 112,
+    "text": "Describe an experience you have gone through that other people haven’t. How has it impacted your perspective?"
+  },
+  {
+    "id": 113,
+    "text": "How has your father influenced your relationships?"
+  },
+  {
+    "id": 114,
+    "text": "Would you rather be liked or respected?"
+  },
+  {
+    "id": 115,
+    "text": "When did you hate yourself the most? Why?"
+  },
+  {
+    "id": 116,
+    "text": "What’s your most authentic form of self-expression?"
+  },
+  {
+    "id": 117,
+    "text": "What group that you belong to holds the most significance for you?"
+  },
+  {
+    "id": 118,
+    "text": "What do you think you will miss most about this period of your life?"
+  },
+  {
+    "id": 119,
+    "text": "If you could give your younger self one piece of advice, what would it be?"
+  },
+  {
+    "id": 120,
+    "text": "How has your relationship with your parents evolved over the years? What events have influenced that change?"
+  },
+  {
+    "id": 121,
+    "text": "How does your relationship with your phone weigh you down?"
+  },
+  {
+    "id": 122,
+    "text": "When was the last time you felt truly vulnerable, and what did you learn from that experience?"
+  },
+  {
+    "id": 123,
+    "text": "What does self-discovery mean to you? How has your understanding of yourself evolved?"
+  },
+  {
+    "id": 124,
+    "text": "When you’re attracted to someone, what qualities or aspects of yourself do you try to highlight or emphasize?"
+  },
+  {
+    "id": 125,
+    "text": "If you could change anything about the way you were raised, what would it be and why?"
+  },
+  {
+    "id": 126,
+    "text": "In what ways have societal inequalities affected your worldview, and how do you navigate these challenges personally?"
+  },
+  {
+    "id": 127,
+    "text": "What’s something you value highly in a friendship or relationship that you feel is often overlooked by others?"
+  },
+  {
+    "id": 128,
+    "text": "Describe a time when you had an intense, irrational fear."
+  },
+  {
+    "id": 129,
+    "text": "Do you believe in the concept of a soulmate? If yes, have you met your soulmate?"
+  },
+  {
+    "id": 130,
+    "text": "If you could go to college tomorrow and choose a major based solely on your passions, what would you study and why?"
+  },
+  {
+    "id": 131,
+    "text": "What about your identity causes people to treat you differently?"
+  },
+  {
+    "id": 132,
+    "text": "What’s one way you’re trying to better yourself right now?"
+  },
+  {
+    "id": 133,
+    "text": "What’s something you wish I understood better about you?"
+  },
+  {
+    "id": 134,
+    "text": "What kind of art or music do you feel most connected to, and why?"
+  },
+  {
+    "id": 135,
+    "text": "Describe your relationship with the educational system."
+  },
+  {
+    "id": 136,
+    "text": "Describe your political ideology without using political figures or parties in your response."
+  },
+  {
+    "id": 137,
+    "text": "What is the most spiritual experience you’ve ever had, and how did it change you?"
+  },
+  {
+    "id": 138,
+    "text": "What would you do if you weren’t afraid?"
+  },
+  {
+    "id": 139,
+    "text": "What’s something you’ve learned about yourself through a physical challenge?"
+  },
+  {
+    "id": 140,
+    "text": "What’s your most unhealthy relationship with a close friend? When did you realize this relationship wasn’t serving you anymore?"
+  },
+  {
+    "id": 141,
+    "text": "What’s the hardest thing you’ve had to forgive yourself for?"
+  },
+  {
+    "id": 142,
+    "text": "Have you ever been attracted to someone who surprised you? What drew you to them?"
+  },
+  {
+    "id": 143,
+    "text": "How would you define a soul? Do you believe everyone has one?"
+  },
+  {
+    "id": 144,
+    "text": "When was the last time you cried, and why?"
+  },
+  {
+    "id": 145,
+    "text": "If you could glimpse a single moment of your future, which would you choose?"
+  },
+  {
+    "id": 146,
+    "text": "What physical aspect of yourself do you feel most insecure about, and how does this insecurity affect you?"
+  },
+  {
+    "id": 147,
+    "text": "Which family member do you feel most similar to?"
+  },
+  {
+    "id": 148,
+    "text": "What commitments have you made that you no longer believe in?"
+  },
+  {
+    "id": 149,
+    "text": "How often do your friendships turn into romantic or sexual feelings?"
+  },
+  {
+    "id": 150,
+    "text": "Do you feel desired?"
+  },
+  {
+    "id": 151,
+    "text": "Are you currently in love?"
+  },
+  {
+    "id": 152,
+    "text": "Who is your favorite teacher you’ve had? What impact did they have on you?"
+  },
+  {
+    "id": 153,
+    "text": "What frustrates you the most about your profession?"
+  },
+  {
+    "id": 154,
+    "text": "How has social media influenced your mental well-being?"
+  },
+  {
+    "id": 155,
+    "text": "Describe a kind act that has had an impact on you."
+  },
+  {
+    "id": 156,
+    "text": "What question would you ask someone who is no longer here?"
+  },
+  {
+    "id": 157,
+    "text": "In what ways do you think you are attractive?"
+  },
+  {
+    "id": 158,
+    "text": "Describe your relationship with sports."
+  }
+]

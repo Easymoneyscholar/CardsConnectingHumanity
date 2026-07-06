@@ -1,0 +1,76 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Cards Connecting Humanity</title>
+<link rel="stylesheet" href="style.css">
+
+<div class="app">
+
+  <!-- START SCREEN -->
+  <section id="screen-start" class="screen active">
+    <div class="card">
+      <h1>Cards Connecting Humanity</h1>
+      <p class="subtitle">Pass the device around. Read the prompt out loud. Talk. Rate it. Repeat.</p>
+
+      <form id="start-form">
+        <label for="player-name">Your name <span class="req">*</span></label>
+        <input type="text" id="player-name" name="player-name" placeholder="e.g. Evan" required autocomplete="off">
+
+        <label for="session-label">Group / session label <span class="opt">(optional)</span></label>
+        <input type="text" id="session-label" name="session-label" placeholder="e.g. Friday game night" autocomplete="off">
+
+        <button type="submit" class="btn btn-primary btn-large">Begin</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- PROMPT SCREEN -->
+  <section id="screen-prompt" class="screen">
+    <div class="card">
+      <p class="prompt-text" id="prompt-text"></p>
+      <button id="btn-rate" class="btn btn-primary btn-large">Rate this prompt</button>
+    </div>
+  </section>
+
+  <!-- RATING SCREEN -->
+  <section id="screen-rating" class="screen">
+    <div class="card">
+      <p class="prompt-text prompt-text-small" id="rating-prompt-text"></p>
+
+      <form id="rating-form">
+        <fieldset class="stars-field">
+          <legend>Rating <span class="req">*</span></legend>
+          <div class="stars" id="star-rating" role="radiogroup" aria-label="Star rating">
+            <button type="button" class="star" data-value="1" aria-label="1 star">★</button>
+            <button type="button" class="star" data-value="2" aria-label="2 stars">★</button>
+            <button type="button" class="star" data-value="3" aria-label="3 stars">★</button>
+            <button type="button" class="star" data-value="4" aria-label="4 stars">★</button>
+            <button type="button" class="star" data-value="5" aria-label="5 stars">★</button>
+          </div>
+          <input type="hidden" id="rating-value" name="rating" required value="">
+        </fieldset>
+
+        <label for="feedback">Feedback <span class="opt">(optional)</span></label>
+        <textarea id="feedback" name="feedback" rows="3" placeholder="Any thoughts on this question?"></textarea>
+
+        <button type="submit" class="btn btn-primary btn-large">Submit &amp; Next</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- END SCREEN -->
+  <section id="screen-end" class="screen">
+    <div class="card">
+      <h1>That's the whole deck!</h1>
+      <p class="subtitle">Thanks for playing and rating every prompt.</p>
+      <button id="btn-restart" class="btn btn-primary btn-large">Start new session</button>
+    </div>
+  </section>
+
+  <footer class="app-footer">
+    <a id="suggest-link" href="https://forms.gle/REPLACE_WITH_YOUR_FORM_ID" target="_blank" rel="noopener">Suggest a new question</a>
+    <span id="sync-status" class="sync-status" aria-live="polite"></span>
+  </footer>
+
+</div>
+
+<script src="app.js"></script>
