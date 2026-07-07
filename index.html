@@ -38,15 +38,27 @@
 
       <form id="rating-form">
         <fieldset class="stars-field">
-          <legend>Rating <span class="req">*</span></legend>
-          <div class="stars" id="star-rating" role="radiogroup" aria-label="Star rating">
+          <legend>Quality <span class="req">*</span></legend>
+          <div class="stars" id="star-quality" role="radiogroup" aria-label="Quality rating">
             <button type="button" class="star" data-value="1" aria-label="1 star">★</button>
             <button type="button" class="star" data-value="2" aria-label="2 stars">★</button>
             <button type="button" class="star" data-value="3" aria-label="3 stars">★</button>
             <button type="button" class="star" data-value="4" aria-label="4 stars">★</button>
             <button type="button" class="star" data-value="5" aria-label="5 stars">★</button>
           </div>
-          <input type="hidden" id="rating-value" name="rating" required value="">
+          <input type="hidden" id="quality-value" name="quality" required value="">
+        </fieldset>
+
+        <fieldset class="stars-field">
+          <legend>Depth <span class="req">*</span></legend>
+          <div class="stars" id="star-depth" role="radiogroup" aria-label="Depth rating">
+            <button type="button" class="star" data-value="1" aria-label="1 star">★</button>
+            <button type="button" class="star" data-value="2" aria-label="2 stars">★</button>
+            <button type="button" class="star" data-value="3" aria-label="3 stars">★</button>
+            <button type="button" class="star" data-value="4" aria-label="4 stars">★</button>
+            <button type="button" class="star" data-value="5" aria-label="5 stars">★</button>
+          </div>
+          <input type="hidden" id="depth-value" name="depth" required value="">
         </fieldset>
 
         <label for="feedback">Feedback <span class="opt">(optional)</span></label>
@@ -67,7 +79,7 @@
   </section>
 
   <footer class="app-footer">
-    <a id="suggest-link" href="https://forms.gle/REPLACE_WITH_YOUR_FORM_ID" target="_blank" rel="noopener">Suggest a new question</a>
+    <a id="suggest-link" href="https://docs.google.com/forms/d/e/1FAIpQLSfx_ZkWToXVNBBmpnsW0lqzl-BuJmSapwSEyRp6R4FjAu69Lw/viewform?usp=sharing&ouid=106591621390096522234" target="_blank" rel="noopener">Suggest a new question</a>
     <span id="sync-status" class="sync-status" aria-live="polite"></span>
   </footer>
 

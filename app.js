@@ -20,7 +20,7 @@
     deckIndex: 0,
     currentPrompt: null,
   };
-  let selectedRating = 0;
+  let starGroups = {};
 
   // ---- DOM ----------------------------------------------------------------
   const screens = {
@@ -39,8 +39,6 @@
 
   const ratingForm = document.getElementById("rating-form");
   const ratingPromptTextEl = document.getElementById("rating-prompt-text");
-  const starButtons = Array.from(document.querySelectorAll(".star"));
-  const ratingValueInput = document.getElementById("rating-value");
   const feedbackInput = document.getElementById("feedback");
 
   const btnRestart = document.getElementById("btn-restart");
@@ -102,34 +100,60 @@
   });
 
   // ---- RATING SCREEN: STARS ---------------------------------------------------
+  function createStarGroup(containerId, hiddenInputId) {
+    const container = document.getElementById(containerId);
+    const buttons = Array.from(container.querySelectorAll(".star"));
+    const hiddenInput = document.getElementById(hiddenInputId);
+    let selected = 0;
+
+    function updateDisplay() {
+      buttons.forEach((btn) => {
+        const val = Number(btn.dataset.value);
+        btn.classList.toggle("filled", val <= selected);
+      });
+    }
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        selected = Number(btn.dataset.value);
+        hiddenInput.value = String(selected);
+        updateDisplay();
+      });
+    });
+
+    return {
+      get value() {
+        return selected;
+      },
+      reset() {
+        selected = 0;
+        hiddenInput.value = "";
+        updateDisplay();
+      },
+    };
+  }
+
+  starGroups = {
+    quality: createStarGroup("star-quality", "quality-value"),
+    depth: createStarGroup("star-depth", "depth-value"),
+  };
+
   function resetRatingForm() {
-    selectedRating = 0;
-    ratingValueInput.value = "";
-    updateStarDisplay();
+    starGroups.quality.reset();
+    starGroups.depth.reset();
     ratingForm.reset();
   }
-
-  function updateStarDisplay() {
-    starButtons.forEach((btn) => {
-      const val = Number(btn.dataset.value);
-      btn.classList.toggle("filled", val <= selectedRating);
-    });
-  }
-
-  starButtons.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      selectedRating = Number(btn.dataset.value);
-      ratingValueInput.value = String(selectedRating);
-      updateStarDisplay();
-    });
-  });
 
   // ---- RATING SCREEN: SUBMIT ---------------------------------------------------
   ratingForm.addEventListener("submit", (e) => {
     e.preventDefault();
 
-    if (!selectedRating) {
-      window.alert("Please choose a star rating.");
+    if (!starGroups.quality.value) {
+      window.alert("Please rate the Quality.");
+      return;
+    }
+    if (!starGroups.depth.value) {
+      window.alert("Please rate the Depth.");
       return;
     }
 
@@ -140,7 +164,8 @@
       prompt_id: session.currentPrompt.id,
       prompt_text: session.currentPrompt.text,
       category: "",
-      rating: selectedRating,
+      quality: starGroups.quality.value,
+      depth: starGroups.depth.value,
       feedback: feedbackInput.value.trim(),
     };
 

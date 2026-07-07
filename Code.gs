@@ -39,7 +39,8 @@ var HEADERS = [
   "Prompt ID",
   "Prompt Text",
   "Category",
-  "Rating",
+  "Quality",
+  "Depth",
   "Feedback",
 ];
 
@@ -71,7 +72,8 @@ function doPost(e) {
       data.prompt_id || "",
       data.prompt_text || "",
       data.category || "",
-      data.rating || "",
+      data.quality || "",
+      data.depth || "",
       data.feedback || "",
     ]);
 
